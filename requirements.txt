@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain_classic
+langchain_text_splitters
+langchain_huggingface
+langchain_groq
+langchain_core
+langchain_community
+langchain_chroma
+langchain_classic
+dotenv
+sentence_transformers
